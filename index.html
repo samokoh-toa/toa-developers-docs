@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TOA — TOA Developer Portal</title>
+  <link rel="icon" href="/assets/logo.png">
+  <link rel="stylesheet" href="/assets/styles.css">
+</head>
+<body>
+  <header class="header">
+    <div style="width:42px;height:42px;border-radius:6px;background:#222"></div>
+    <div>
+      <div style="font-weight:800;letter-spacing:.5px">TOA — Taste of Africa</div>
+      <div style="font-size:12px;color:#ddd">Lion & Globe • Enterprise Platform</div>
+    </div>
+  </header>
+  <main class="wrap">
+    <section class="hero">
+      <h1>TOA Developer Portal</h1>
+      
+<p>Everything you need to integrate with the TOA Platform.</p>
+<div class="card">
+  <h3>Start here</h3>
+  <ul>
+    <li><a href="#auth">Authentication</a> — Bearer tokens, HMAC webhooks</li>
+    <li><a href="#orders">Orders API</a> — create/track orders</li>
+    <li><a href="#webhooks">Webhooks</a> — delivery + payout events</li>
+  </ul>
+</div>
+<div class="card" id="auth"><h3>Authentication</h3><p>Send <code>Authorization: Bearer &lt;token&gt;</code> over HTTPS.</p></div>
+<div class="card" id="orders"><h3>Orders</h3><p><code>POST /v1/orders</code>, <code>GET /v1/orders/:id</code>. JSON responses.</p></div>
+<div class="card" id="webhooks"><h3>Webhooks</h3><p>Subscribe to <code>order.created</code>, <code>order.fulfilled</code>, <code>payout.sent</code>.</p></div>
+
+    </section>
+    <div class="footer">© 2025 TOA Technologies, Inc.</div>
+  </main>
+</body>
+</html>
